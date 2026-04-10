@@ -24,6 +24,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
+        		'spawn_target = turtle_scanner_Yannel_Andritiana.spawn_target:main'
         ],
     },
 )
